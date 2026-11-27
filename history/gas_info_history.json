@@ -9960,5 +9960,16 @@
    "Gasolina IO98": 1.963
   },
   "PDF URL": "https://joram.madeira.gov.pt/joram/2serie/Ano%20de%202026/IISerie-212-2026-11-20Supl3.pdf"
+ },
+ "2026-11-30": {
+  "Start date": "2026-11-30",
+  "End date": "2026-12-06",
+  "Gas": {
+   "Gasolina IO95": 1.78,
+   "Gasóleo Rodoviário": 1.974,
+   "Gasóleo Colorido e Marcado": 1.526,
+   "Gasolina IO98": 1.93
+  },
+  "PDF URL": "https://joram.madeira.gov.pt/joram/2serie/Ano%20de%202026/IISerie-216-2026-11-27Supl.pdf"
  }
 }
