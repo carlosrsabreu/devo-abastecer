@@ -2,7 +2,7 @@ requests~=2.34.2
 tweepy~=4.17.0
 pypdf~=7.2
 matplotlib~=3.11.2
-pandas~=3.1.1
+pandas~=3.1.2
 beautifulsoup4~=4.15.0
 atproto
 pytest~=9.2.0
